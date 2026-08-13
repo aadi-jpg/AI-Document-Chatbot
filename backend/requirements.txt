@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic-settings
+sqlalchemy
+aiosqlite
+greenlet
+pyjwt
+bcrypt
+chromadb
+google-genai
+langchain
+langchain-community
+pypdf
+docx2txt
+python-pptx
+python-dotenv

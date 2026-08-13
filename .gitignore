@@ -1,0 +1,32 @@
+# --- Secrets ---
+.env
+backend/.env
+
+# --- Python / backend ---
+backend/venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# --- Local databases & generated data ---
+backend/app.db
+backend/chroma_db/
+chroma_db/
+backend/uploads/
+uploads/
+
+# --- Node / frontend ---
+frontend/node_modules/
+node_modules/
+frontend/dist/
+dist/
+
+# --- Editor / OS clutter ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Logs ---
+*.log
